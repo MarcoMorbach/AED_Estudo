@@ -15,7 +15,7 @@ struct no *entrar(struct no*cabeca, int numero){
 	//Criacao do novo no
 	struct no *novoNo = (struct no *) malloc(sizeof(struct no));
 	novoNo -> numero = numero;
-	novoNo -> proximo = cabeca; // o novo no vai apontar para o proximo que é a cabeca velha, portanto, Vira a cabeca nova
+	novoNo -> proximo = cabeca; // o novo no vai apontar para o proximo que é a cabeca velha, portanto, Vira a cabeca nova no return
 	
 	return novoNo;
 }
@@ -57,7 +57,7 @@ int main(){
 	
 	//Processamento
 	for(i = 0; i < 100000; i++){
-		cabeca = entrar(cabeca, i);
+		cabeca	 = entrar(cabeca, i);
 	}
 	for(i = 0; i < 100000; i++){
 		cabeca = sair(cabeca);
