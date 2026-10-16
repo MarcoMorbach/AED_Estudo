@@ -15,6 +15,7 @@ struct no *inserir(struct no *raiz, int numero) {
 	
 	//caso facil: Arvore vazia
 	if(raiz == NULL){
+		
 		//Criacao do novo no
 		struct no *novoNo = (struct no *) malloc(sizeof(struct no));
 		novoNo -> numero = numero;
