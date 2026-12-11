@@ -8,7 +8,7 @@
 /////////////////////////////////////
 //Declaracao de Constantes
 
-#define QTD_VERTICES 5
+#define QTD_VERTICES 500
 
 //////////////////
 //Funcao que cria o Grafo 
@@ -30,7 +30,7 @@ void construir(int matriz[QTD_VERTICES][QTD_VERTICES], int aleatorio) {
 				adjacencia = (strcmp(leitor, "s") == 0);
 			}
 			matriz[i][j] = adjacencia;
-			matriz[i][j] = adjacencia;
+			matriz[j][i] = adjacencia;
 		}
 	}
 }
@@ -89,7 +89,7 @@ int main(){
 	
 	construir(matriz, 1);
 	
-	procurarPercurso(matriz, 0, 4);
+	procurarPercurso(matriz, 0, 499);
 }
 
 
